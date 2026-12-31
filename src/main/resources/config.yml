@@ -1,0 +1,19 @@
+interval-seconds: 30
+radius-xz: 24
+radius-y: 14
+restore-before-spin: true
+pool:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄹ
+  - ㅁ
+  - ㅂ
+  - ㅅ
+  - ㅇ
+  - ㅈ
+  - ㅊ
+  - ㅋ
+  - ㅌ
+  - ㅍ
+  - ㅎ

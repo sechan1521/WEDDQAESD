@@ -1,0 +1,9 @@
+name: ChosungRoulette
+version: 1.0.0
+main: me.user.chosungroulette.ChosungRoulettePlugin
+api-version: '1.20'
+commands:
+  chosung:
+    description: 초성 룰렛 제어 명령어
+    usage: /chosung <start|stop|restore|spin>
+    permission: chosungroulette.admin
